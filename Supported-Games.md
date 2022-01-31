@@ -1,13 +1,15 @@
+## Ready for Use
+
 ### In Progress
-- Welcome To (work in progress)
+- Welcome To
 
 ### Planned
-- Wingspan (planned)
-- Hadrian's Wall (planned)
-- Fleet: The Dice Game (planned)
-- Caverna
+- Wingspan
+- Hadrian's Wall
+- Fleet: The Dice Game
 
 ## Possible, but Research Needed
+- Caverna
 - Gaia Project
 - Charterstone
 - Great Western Trail (look into fan made variants as well)
