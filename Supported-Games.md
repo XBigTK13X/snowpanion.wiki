@@ -1,7 +1,7 @@
 ### Ready for Use
+- [Welcome To](https://boardgamegeek.com/boardgame/233867/welcome)
 
 ### In Progress
-- Welcome To
 
 ### Planned
 - Wingspan
