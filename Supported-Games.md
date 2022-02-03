@@ -16,3 +16,4 @@
 - Anachrony
 - [Games by Dave Truzci](https://boardgamegeek.com/thread/2697571/ranking-all-david-turczi-solo-modes)
 - Pax Pamir 2nd Edition
+- Quacks of Quedlinberg (fan made variant)
