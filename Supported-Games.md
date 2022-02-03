@@ -8,7 +8,7 @@
 - Hadrian's Wall
 - Fleet: The Dice Game
 
-## Possible, but Research Needed
+### Possible, but Research Needed
 - Caverna
 - Gaia Project
 - Charterstone
@@ -17,3 +17,7 @@
 - [Games by Dave Truzci](https://boardgamegeek.com/thread/2697571/ranking-all-david-turczi-solo-modes)
 - Pax Pamir 2nd Edition
 - Quacks of Quedlinberg (fan made variant)
+
+### Won't Be Supported
+- Aeon's End
+    - [Has a great Android helper app already.](https://play.google.com/store/apps/details?id=com.phonegap.aeonsendassistant&hl=en_US&gl=US)
