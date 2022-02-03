@@ -1,10 +1,10 @@
 ### Ready for Use
-- [Welcome To](https://boardgamegeek.com/boardgame/233867/welcome)
+- [Welcome To - Has no existing competitor](https://boardgamegeek.com/boardgame/233867/welcome)
 
 ### In Progress
 
 ### Planned
-- Wingspan
+- Wingspan - Has an existing Android app, but reviews say it is buggy and scores incorrectly
 - Hadrian's Wall
 - Fleet: The Dice Game
 
