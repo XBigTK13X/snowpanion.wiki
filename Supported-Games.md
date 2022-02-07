@@ -3,6 +3,8 @@
      - Has no existing competitor
 
 ### In Progress
+- [To the Death!](https://boardgamegeek.com/boardgame/283805/death)
+     - Has no existing competitor
 
 ### Planned
 - Wingspan
