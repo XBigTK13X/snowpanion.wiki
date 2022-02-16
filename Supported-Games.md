@@ -14,6 +14,8 @@
 
 ### Possible, but Research Needed
 - Caverna
+- Marvel United
+    - Would only manage the villain and city
 - Gaia Project
 - Charterstone
 - Great Western Trail (look into fan made variants as well)
