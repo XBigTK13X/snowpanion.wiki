@@ -11,11 +11,12 @@
     - Has an existing Android app, but reviews say it is buggy and scores incorrectly
 - Hadrian's Wall
 - Fleet: The Dice Game
+- Viticulture
+- Marvel United
+    - Would manage the villain and city
 
 ### Possible, but Research Needed
 - Caverna
-- Marvel United
-    - Would only manage the villain and city
 - Gaia Project
 - Charterstone
 - Great Western Trail (look into fan made variants as well)
